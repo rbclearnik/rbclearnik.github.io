@@ -1,0 +1,1207 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>懂帝b在线观看_懂帝b剧集片单_懂帝b直播回放</title>
+<meta name="description" content="懂帝b在线观看内容索引，汇总懂帝b系列剧集、直播回放、幕后花絮与角色档案，含更新进度、看点解析、FAQ与观众评论，适合追更与查找回放。">
+<meta name="keywords" content="剧集片单,直播回放,幕后花絮,角色档案,追更日历">
+<style>
+:root{
+  --ink:#14161c;
+  --ink-2:#3d4352;
+  --ink-3:#6b7284;
+  --line:#e3e6ee;
+  --line-2:#eef0f6;
+  --bg:#f6f7fb;
+  --panel:#ffffff;
+  --brand:#1f3ae0;
+  --brand-2:#0a1a86;
+  --brand-soft:#eaeeff;
+  --accent:#e8462b;
+  --accent-soft:#fff0ec;
+  --gold:#b8860b;
+  --gold-soft:#fdf6e3;
+  --ok:#0f7a52;
+  --radius:14px;
+  --radius-s:9px;
+  --shadow:0 1px 2px rgba(20,22,28,.05),0 8px 24px rgba(20,22,28,.06);
+  --shadow-s:0 1px 2px rgba(20,22,28,.06);
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --sticky-h:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font);font-size:15px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.01em}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+ul,ol{margin:0;padding:0;list-style:none}
+img{display:block;max-width:100%}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+
+/* ============ 吸顶公告条 + 页头 ============ */
+.sticky-top{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,var(--brand-2),var(--brand) 55%,#3a52ff);
+  color:#fff;font-size:13px;
+}
+.notice-in{
+  max-width:1360px;margin:0 auto;padding:8px 20px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.notice b{font-weight:700}
+.notice .dot{width:6px;height:6px;border-radius:50%;background:#7dffc0;box-shadow:0 0 0 3px rgba(125,255,192,.25);flex:0 0 auto}
+.notice a{margin-left:auto;color:#fff;border-bottom:1px solid rgba(255,255,255,.5);font-weight:600;white-space:nowrap}
+
+.site-head{background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);box-shadow:var(--shadow-s)}
+.head-in{
+  max-width:1360px;margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:20px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{width:38px;height:38px;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.2}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:.02em}
+.brand-sub{font-size:11px;color:var(--ink-3);letter-spacing:.14em;text-transform:uppercase}
+.nav{display:flex;gap:4px;margin-left:8px;flex-wrap:wrap}
+.nav a{
+  padding:6px 11px;border-radius:var(--radius-s);font-size:14px;color:var(--ink-2);font-weight:500;
+  transition:background .15s,color .15s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-wrap input{
+  width:210px;padding:8px 34px 8px 12px;border:1px solid var(--line);border-radius:999px;
+  font-size:13.5px;background:#fbfcff;color:var(--ink);transition:border-color .15s,box-shadow .15s;
+}
+.search-wrap input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);outline:none;background:#fff}
+.search-wrap .sicon{position:absolute;right:11px;width:15px;height:15px;color:var(--ink-3);pointer-events:none}
+.btn-live{
+  display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#fff;
+  padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:700;border:0;
+}
+.btn-live .pulse{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* ============ 布局骨架 ============ */
+.shell{max-width:1360px;margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;
+  grid-template-columns:186px minmax(0,1fr) 268px;
+  gap:24px;align-items:start;
+  padding:24px 0 56px;
+}
+section[id]{scroll-margin-top:calc(var(--sticky-h) + 14px)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-s)}
+
+/* ============ 首屏 ============ */
+.hero{
+  grid-column:1/-1;
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(31,58,224,.20),transparent 62%),
+    radial-gradient(700px 320px at 6% 110%,rgba(232,70,43,.13),transparent 60%),
+    linear-gradient(160deg,#0d1230 0%,#161c46 48%,#1d2560 100%);
+  color:#fff;border-radius:18px;
+  padding:38px 36px 34px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:44px 44px;
+  mask-image:linear-gradient(180deg,rgba(0,0,0,.8),transparent 78%);
+}
+.hero-left{position:relative;z-index:2}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;
+  color:#c9d3ff;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  padding:5px 12px;border-radius:999px;margin-bottom:16px;letter-spacing:.03em;
+}
+.hero-kicker .kd{width:6px;height:6px;border-radius:50%;background:#7dffc0}
+.hero h1{font-size:clamp(28px,3.4vw,42px);letter-spacing:.02em;margin-bottom:14px}
+.hero h1 em{font-style:normal;color:#8fb0ff}
+.hero-lead{color:#c6cdf0;font-size:15px;max-width:44em;margin-bottom:20px}
+.hero-lead strong{color:#fff;font-weight:600}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0d1230;
+  padding:11px 20px;border-radius:10px;font-weight:700;font-size:14.5px;border:0;
+  box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .15s;
+}
+.btn-primary:hover{transform:translateY(-1px)}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);
+  color:#e6ebff;border:1px solid rgba(255,255,255,.25);
+  padding:11px 18px;border-radius:10px;font-weight:600;font-size:14.5px;
+}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;position:relative;z-index:2}
+.hero-stats div{display:flex;flex-direction:column}
+.hero-stats b{font-size:21px;letter-spacing:.02em}
+.hero-stats span{font-size:12px;color:#96a0cf}
+.hero-right{position:relative;z-index:2;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.mini-card{
+  display:flex;gap:12px;align-items:center;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:12px;padding:10px 12px;backdrop-filter:blur(4px);
+}
+.mini-card img{width:64px;height:44px;object-fit:cover;border-radius:7px;flex:0 0 auto}
+.mini-card .mc-t{font-size:13.5px;font-weight:700;line-height:1.4}
+.mini-card .mc-s{font-size:11.5px;color:#a7b1dd;line-height:1.4}
+.mini-card .mc-tag{
+  margin-left:auto;font-size:11px;font-weight:700;color:#0d1230;background:#8fb0ff;
+  padding:3px 8px;border-radius:999px;white-space:nowrap;flex:0 0 auto;
+}
+
+/* ============ 左频道栏 ============ */
+.channel-nav{position:sticky;top:calc(var(--sticky-h) + 16px);padding:16px 12px}
+.channel-nav h2{font-size:12px;letter-spacing:.16em;color:var(--ink-3);font-weight:700;padding:0 8px 10px;text-transform:uppercase}
+.channel-nav li a{
+  display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:var(--radius-s);
+  font-size:14px;color:var(--ink-2);font-weight:500;transition:background .15s,color .15s;
+}
+.channel-nav li a:hover{background:var(--brand-soft);color:var(--brand)}
+.channel-nav li a .ci{width:16px;height:16px;color:var(--ink-3);flex:0 0 auto}
+.channel-nav li a:hover .ci{color:var(--brand)}
+.channel-nav li a .cn{margin-left:auto;font-size:11px;color:var(--ink-3);background:var(--line-2);padding:1px 7px;border-radius:999px;font-weight:600}
+.channel-nav .nav-sep{height:1px;background:var(--line-2);margin:10px 8px}
+
+/* ============ 主内容区 ============ */
+.main-col{display:flex;flex-direction:column;gap:22px;min-width:0}
+.block{padding:22px 22px 24px}
+.block-head{display:flex;align-items:flex-end;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+.block-head h2{font-size:20px;letter-spacing:.01em}
+.block-head .sub{font-size:13px;color:var(--ink-3);padding-bottom:3px}
+.block-head .more{margin-left:auto;font-size:13px;color:var(--brand);font-weight:600;padding-bottom:3px}
+.block-head .more:hover{text-decoration:underline}
+.block-desc{font-size:13.5px;color:var(--ink-3);margin-bottom:16px}
+
+/* 概览正文 */
+.overview p{color:var(--ink-2);font-size:14.6px;line-height:1.85;margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--ink);font-weight:700;background:linear-gradient(transparent 62%,#d8e1ff 62%);padding:0 1px}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pick-card{
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;
+  display:flex;flex-direction:column;transition:box-shadow .18s,transform .18s,border-color .18s;
+}
+.pick-card:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:#cfd8f5}
+.pick-card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--line-2)}
+.pick-card .thumb img{width:100%;height:100%;object-fit:cover}
+.pick-card .badge{
+  position:absolute;left:9px;top:9px;font-size:11px;font-weight:700;color:#fff;
+  background:rgba(13,18,48,.82);padding:3px 8px;border-radius:6px;backdrop-filter:blur(3px);
+}
+.pick-card .score{
+  position:absolute;right:9px;bottom:9px;font-size:12px;font-weight:800;color:#5a4200;
+  background:#ffe08a;padding:2px 7px;border-radius:6px;
+}
+.pick-body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.pick-body h3{font-size:15px;line-height:1.45}
+.pick-tags{display:flex;gap:5px;flex-wrap:wrap}
+.tag{font-size:11px;color:var(--ink-3);background:var(--line-2);padding:2px 7px;border-radius:5px;font-weight:600}
+.tag.b{background:var(--brand-soft);color:var(--brand)}
+.tag.a{background:var(--accent-soft);color:var(--accent)}
+.pick-body p{font-size:13px;color:var(--ink-3);line-height:1.65;flex:1}
+.pick-meta{display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:8px}
+.pick-meta .hot{color:var(--accent);font-weight:700}
+
+/* 最新更新列表 */
+.update-list{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.update-item{
+  display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line-2);align-items:flex-start;
+}
+.update-item .time{
+  flex:0 0 58px;font-size:11.5px;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);border-radius:6px;text-align:center;padding:3px 0;margin-top:2px;
+}
+.update-item .ut{font-size:14px;font-weight:600;line-height:1.5}
+.update-item .ud{font-size:12.5px;color:var(--ink-3);line-height:1.55}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cat-btn{
+  display:flex;flex-direction:column;gap:3px;text-align:left;
+  border:1px solid var(--line);background:#fff;border-radius:var(--radius-s);
+  padding:11px 12px;transition:border-color .15s,background .15s,box-shadow .15s;
+}
+.cat-btn b{font-size:14px;font-weight:700;color:var(--ink)}
+.cat-btn span{font-size:11.5px;color:var(--ink-3)}
+.cat-btn:hover{border-color:#c3cff7;background:#fbfcff}
+.cat-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);box-shadow:0 4px 14px rgba(31,58,224,.25)}
+.cat-btn[aria-pressed="true"] b,.cat-btn[aria-pressed="true"] span{color:#fff}
+.cat-btn[aria-pressed="true"] span{color:#c9d3ff}
+.filter-status{font-size:12.5px;color:var(--ink-3);margin-top:12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.filter-status .clear{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:12px;
+  padding:3px 10px;color:var(--ink-2);font-weight:600;
+}
+.filter-status .clear:hover{border-color:var(--brand);color:var(--brand)}
+.filter-empty{
+  display:none;margin-top:14px;padding:18px;border:1px dashed var(--line);
+  border-radius:var(--radius-s);text-align:center;color:var(--ink-3);font-size:13.5px;background:#fbfcff;
+}
+.filter-empty.show{display:block}
+
+/* 深度解析 */
+.deep h2{margin-bottom:6px}
+.deep .lead{font-size:14.2px;color:var(--ink-2);line-height:1.85;margin-bottom:8px}
+.deep h3{font-size:16px;margin:20px 0 8px;padding-left:11px;border-left:3px solid var(--brand);line-height:1.4}
+.deep p{font-size:14.4px;color:var(--ink-2);line-height:1.85;margin-bottom:10px}
+.deep ul{margin:6px 0 12px;display:flex;flex-direction:column;gap:7px}
+.deep li{font-size:14.2px;color:var(--ink-2);line-height:1.75;padding-left:18px;position:relative}
+.deep li::before{content:"";position:absolute;left:4px;top:10px;width:6px;height:6px;border-radius:2px;background:var(--brand);opacity:.7}
+.deep li b{color:var(--ink);font-weight:700}
+
+/* 对照面板 */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 4px}
+.compare-col{border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden}
+.compare-col .ch{font-size:13px;font-weight:700;padding:8px 12px;background:var(--line-2);color:var(--ink)}
+.compare-col.c1 .ch{background:var(--brand-soft);color:var(--brand)}
+.compare-col.c2 .ch{background:var(--gold-soft);color:var(--gold)}
+.compare-col ul{padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.compare-col li{font-size:13px;color:var(--ink-2);padding-left:16px;position:relative;line-height:1.6}
+.compare-col li::before{content:"";position:absolute;left:2px;top:8px;width:5px;height:5px;border-radius:50%;background:var(--ink-3)}
+
+/* 观看路径（编号步骤） */
+.steps{display:flex;flex-direction:column;gap:0;counter-reset:step}
+.step{display:flex;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.step:last-child{border-bottom:0;padding-bottom:0}
+.step .num{
+  counter-increment:step;flex:0 0 30px;height:30px;border-radius:9px;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:13.5px;
+  display:flex;align-items:center;justify-content:center;
+}
+.step .num::before{content:counter(step,decimal-leading-zero)}
+.step .sc h4{font-size:14.5px;margin-bottom:3px}
+.step .sc p{font-size:13.3px;color:var(--ink-3);line-height:1.7}
+
+/* FAQ */
+.faq details{
+  border:1px solid var(--line);border-radius:var(--radius-s);background:#fff;margin-bottom:9px;
+  overflow:hidden;transition:border-color .15s;
+}
+.faq details[open]{border-color:#c3cff7;box-shadow:var(--shadow-s)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:12px 40px 12px 14px;position:relative;
+  font-size:14.3px;font-weight:600;color:var(--ink);line-height:1.55;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"";position:absolute;right:16px;top:50%;width:8px;height:8px;
+  border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);
+  transform:translateY(-70%) rotate(45deg);transition:transform .18s;
+}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg);border-color:var(--brand)}
+.faq summary:hover{color:var(--brand)}
+.faq .fa-a{padding:0 14px 14px;font-size:13.6px;color:var(--ink-2);line-height:1.8;border-top:1px solid var(--line-2);padding-top:11px}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.comment{
+  border:1px solid var(--line);border-radius:var(--radius-s);padding:11px 13px;background:#fdfdff;
+  display:flex;flex-direction:column;gap:6px;
+}
+.comment .cm-head{display:flex;align-items:center;gap:8px}
+.comment .avatar{
+  width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:11.5px;font-weight:800;color:#fff;flex:0 0 auto;
+}
+.comment .cm-name{font-size:12.8px;font-weight:700;color:var(--ink)}
+.comment .cm-about{font-size:11px;color:var(--brand);background:var(--brand-soft);padding:1px 7px;border-radius:5px;margin-left:auto;white-space:nowrap}
+.comment p{font-size:13.1px;color:var(--ink-2);line-height:1.7}
+.comment .cm-foot{font-size:11px;color:var(--ink-3);display:flex;gap:12px;border-top:1px dashed var(--line-2);padding-top:6px}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:13px}
+.news-item{display:flex;gap:14px;align-items:flex-start;padding-bottom:13px;border-bottom:1px solid var(--line-2)}
+.news-item:last-child{border-bottom:0;padding-bottom:0}
+.news-item img{width:112px;height:76px;object-fit:cover;border-radius:9px;flex:0 0 auto}
+.news-body h3{font-size:14.8px;line-height:1.5;margin-bottom:4px}
+.news-body h3:hover{color:var(--brand)}
+.news-body .nd{font-size:12.5px;color:var(--ink-3);line-height:1.65}
+.news-meta{display:flex;gap:10px;font-size:11.5px;color:var(--ink-3);margin-top:5px;flex-wrap:wrap}
+.news-meta .cat{color:var(--brand);font-weight:700}
+
+/* 相关推荐标签索引 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:8px}
+.rel-tag{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:6px 13px;font-size:13px;color:var(--ink-2);font-weight:600;transition:all .15s;
+}
+.rel-tag:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.rel-tag .rc{font-size:11px;color:var(--ink-3);font-weight:600}
+.rel-tag:hover .rc{color:var(--brand)}
+
+/* 榜单 */
+.rank-list{display:flex;flex-direction:column;gap:2px}
+.rank-item{display:flex;align-items:center;gap:12px;padding:9px 8px;border-radius:var(--radius-s);transition:background .15s}
+.rank-item:hover{background:#f8faff}
+.rank-no{
+  flex:0 0 22px;height:22px;border-radius:6px;font-size:12px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;background:var(--line-2);color:var(--ink-3);
+}
+.rank-item:nth-child(1) .rank-no{background:#e8462b;color:#fff}
+.rank-item:nth-child(2) .rank-no{background:#f08a3c;color:#fff}
+.rank-item:nth-child(3) .rank-no{background:#e8b53c;color:#fff}
+.rank-item .rt{font-size:13.8px;font-weight:600;line-height:1.5}
+.rank-item .rs{font-size:11.5px;color:var(--ink-3)}
+.rank-item .rv{margin-left:auto;font-size:12px;font-weight:800;color:var(--accent);white-space:nowrap}
+
+/* ============ 右侧辅助栏 ============ */
+.side-col{display:flex;flex-direction:column;gap:18px;min-width:0}
+.side-card{padding:16px 15px}
+.side-card h2{font-size:14px;margin-bottom:12px;display:flex;align-items:center;gap:7px}
+.side-card h2 .bar{width:3px;height:14px;border-radius:2px;background:var(--brand)}
+.hot-list{display:flex;flex-direction:column;gap:2px}
+.hot-list li a{display:flex;gap:9px;padding:6px 6px;border-radius:7px;font-size:13.2px;line-height:1.5;color:var(--ink-2);transition:background .15s,color .15s}
+.hot-list li a:hover{background:var(--brand-soft);color:var(--brand)}
+.hot-list .hn{font-weight:800;color:var(--ink-3);font-size:12px;flex:0 0 14px}
+.hot-list li:nth-child(-n+3) .hn{color:var(--accent)}
+.hot-list .ht{margin-left:auto;font-size:11px;color:var(--ink-3);flex:0 0 auto}
+
+.sched{display:flex;flex-direction:column;gap:9px}
+.sched-item{display:flex;gap:9px;align-items:flex-start}
+.sched-item .sd{flex:0 0 40px;font-size:11px;font-weight:800;color:var(--brand);background:var(--brand-soft);border-radius:6px;text-align:center;padding:3px 0}
+.sched-item .sc-t{font-size:13px;font-weight:600;line-height:1.45}
+.sched-item .sc-s{font-size:11.5px;color:var(--ink-3);line-height:1.5}
+
+.quote-card{
+  background:linear-gradient(150deg,#101736,#1b2454);color:#dfe5ff;border-radius:var(--radius);
+  padding:18px 16px;border:1px solid #26306b;
+}
+.quote-card .qmark{font-size:26px;line-height:1;color:#7f92ff;font-family:Georgia,serif;margin-bottom:6px}
+.quote-card p{font-size:13.2px;line-height:1.8;color:#c9d3ff}
+.quote-card .qa{margin-top:11px;display:flex;align-items:center;gap:8px;font-size:11.8px;color:#8c98d6;border-top:1px solid rgba(255,255,255,.12);padding-top:10px}
+.quote-card .qa b{color:#fff;font-weight:700;font-size:12.4px}
+
+.side-note{font-size:12px;color:var(--ink-3);line-height:1.75;padding:0 2px}
+
+/* ============ 页尾 ============ */
+.site-foot{background:#101736;color:#a9b3d9;margin-top:0}
+.foot-in{max-width:1360px;margin:0 auto;padding:40px 20px 26px}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-brand .brand-name{color:#fff;font-size:18px}
+.foot-brand p{font-size:12.8px;line-height:1.8;margin-top:10px;max-width:26em;color:#93a0cc}
+.foot-col h3{font-size:12.5px;color:#fff;letter-spacing:.08em;margin-bottom:11px;font-weight:700}
+.foot-col li{margin-bottom:7px}
+.foot-col a{font-size:12.8px;color:#93a0cc;transition:color .15s}
+.foot-col a:hover{color:#fff}
+.foot-bottom{padding-top:20px;display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:#7d88b3;line-height:1.8}
+.foot-bottom .legal{margin-left:auto;text-align:right}
+.foot-bottom .legal span{display:block}
+
+/* ============ 响应式 ============ */
+@media (max-width:1080px){
+  .layout{grid-template-columns:200px minmax(0,1fr);gap:20px}
+  .side-col{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+  .hero{grid-template-columns:1fr;gap:20px;padding:30px 26px}
+  .hero-right{flex-direction:row;flex-wrap:wrap}
+  .mini-card{flex:1 1 240px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  :root{--sticky-h:96px}
+  .head-in{flex-wrap:wrap;gap:12px;padding:10px 16px}
+  .nav{order:3;width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{white-space:nowrap}
+  .head-tools{margin-left:auto}
+  .search-wrap input{width:150px}
+  .layout{grid-template-columns:1fr;padding-top:18px}
+  .channel-nav{position:static;grid-column:1/-1;padding:12px}
+  .channel-nav h2{padding-bottom:8px}
+  .channel-nav ul{display:flex;gap:6px;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px;scrollbar-width:none}
+  .channel-nav ul::-webkit-scrollbar{display:none}
+  .channel-nav li a{white-space:nowrap;padding:7px 12px;background:var(--line-2)}
+  .channel-nav li a .cn{display:none}
+  .channel-nav .nav-sep{display:none}
+  .side-col{grid-template-columns:1fr 1fr}
+  .comment-grid,.update-list{grid-template-columns:1fr}
+  .shell{padding:0 14px}
+  .block{padding:18px 16px 20px}
+  .compare{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .hero{padding:24px 18px;border-radius:14px}
+  .hero h1{font-size:26px}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .side-col{grid-template-columns:1fr}
+  .foot-top{grid-template-columns:1fr;gap:22px}
+  .foot-bottom .legal{margin-left:0;text-align:left}
+  .search-wrap input{width:120px}
+  .news-item img{width:88px;height:64px}
+  .hero-stats{gap:18px}
+  .brand-sub{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice">
+    <div class="notice-in">
+      <span class="dot" aria-hidden="true"></span>
+      <span><b>本周更新</b> 懂帝b 第二季第 8 集已上线，直播回放新增 4 场，角色档案补录 6 条</span>
+      <a href="#updates">查看更新明细</a>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="head-in">
+      <a class="brand" href="#top" aria-label="懂帝b在线观看 首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="懂帝b 品牌标志">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="#1f3ae0"/>
+          <path d="M13 11.5h8.2c5.6 0 9.3 3.3 9.3 8.5s-3.7 8.5-9.3 8.5H13z" fill="#fff" opacity=".95"/>
+          <path d="M18 16.5h3.1c2.4 0 4 1.4 4 3.5s-1.6 3.5-4 3.5H18z" fill="#1f3ae0"/>
+          <circle cx="30.5" cy="11.5" r="3.4" fill="#e8462b"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">懂帝b在线观看</span>
+          <span class="brand-sub">DONGB · 剧集与回放索引</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主题导航">
+        <a href="#picks">精选片单</a>
+        <a href="#updates">更新动态</a>
+        <a href="#cats">分类筛选</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">观看路径</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-wrap">
+          <input id="q" type="search" placeholder="搜条目 / 类型 / 角色" aria-label="在页面内查找条目">
+          <svg class="sicon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5 17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <a class="btn-live" href="#updates"><span class="pulse" aria-hidden="true"></span>直播回放</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="shell" id="top">
+  <div class="layout">
+
+    <!-- ============ 首屏 ============ -->
+    <section class="hero" aria-labelledby="h1-title">
+      <div class="hero-left">
+        <span class="hero-kicker"><span class="kd" aria-hidden="true"></span>第二季更新中 · 每周三、周六 20:00</span>
+        <h1 id="h1-title">懂帝b<em>在线观看</em></h1>
+        <p class="hero-lead">
+          一个围绕 <strong>懂帝b</strong> 系列剧集与直播回放整理的内容索引：正片分集、直播录像、幕后花絮、角色档案与追更日历集中在一处，按更新进度和类型标签快速定位，适合追更观众与查找回放的人。
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#picks">从片单开始看
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn-ghost" href="#updates">看最新更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b><span>正片分集</span></div>
+          <div><b>46</b><span>直播回放</span></div>
+          <div><b>9.1</b><span>观众综合评分</span></div>
+          <div><b>周三/周六</b><span>固定更新日</span></div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="mini-card">
+          <img src="https://picsum.photos/seed/dongdi-s2e08/400/300" width="64" height="44" alt="懂帝b第二季第八集分集封面" loading="lazy">
+          <div>
+            <div class="mc-t">第二季 · 第 8 集《暗线》</div>
+            <div class="mc-s">正片 42 分钟 · 今日上线</div>
+          </div>
+          <span class="mc-tag">NEW</span>
+        </div>
+        <div class="mini-card">
+          <img src="https://picsum.photos/seed/dongdi-live1127/400/300" width="64" height="44" alt="懂帝b深夜直播回放封面" loading="lazy">
+          <div>
+            <div class="mc-t">深夜直播回放 · 11/27 场</div>
+            <div class="mc-s">127 分钟 · 含观众问答环节</div>
+          </div>
+          <span class="mc-tag">回放</span>
+        </div>
+        <div class="mini-card">
+          <img src="https://picsum.photos/seed/dongdi-dangan/400/300" width="64" height="44" alt="懂帝b角色档案封面" loading="lazy">
+          <div>
+            <div class="mc-t">角色档案 · 沈砚线整理</div>
+            <div class="mc-s">6 条新增 · 含时间线对照</div>
+          </div>
+          <span class="mc-tag">档案</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 左频道栏 ============ -->
+    <aside class="panel channel-nav" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <ul>
+        <li><a href="#picks"><svg class="ci" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M7 8h6M7 12h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>精选片单<span class="cn">12</span></a></li>
+        <li><a href="#updates"><svg class="ci" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.7"/><path d="M10 6v4.4l3 1.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>更新动态<span class="cn">10</span></a></li>
+        <li><a href="#cats"><svg class="ci" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 5h5v5H4zM11 5h5v5h-5zM4 12h5v4H4zM11 12h5v4h-5z" stroke="currentColor" stroke-width="1.6"/></svg>分类筛选<span class="cn">8</span></a></li>
+        <li><a href="#deep"><svg class="ci" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 16V6.5L10 3l6 3.5V16" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 16v-4h4v4" stroke="currentColor" stroke-width="1.7"/></svg>深度解析</a></li>
+        <li><a href="#guide"><svg class="ci" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>观看路径</a></li>
+        <li><a href="#faq"><svg class="ci" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.7"/><path d="M8 8a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6 1v.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="10" cy="14" r=".9" fill="currentColor"/></svg>常见问题</a></li>
+        <li><a href="#comments"><svg class="ci" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h7A2.5 2.5 0 0 1 16 6.5v4A2.5 2.5 0 0 1 13.5 13H9l-4 3v-3H6.5A2.5 2.5 0 0 1 4 10.5z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>观众评论</a></li>
+        <li><a href="#news"><svg class="ci" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 5h12v10H4z" stroke="currentColor" stroke-width="1.7"/><path d="M7 8h6M7 11h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>相关资讯</a></li>
+        <li><a href="#rank"><svg class="ci" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 15V9M10 15V5M15 15v-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>热度榜</a></li>
+      </ul>
+      <div class="nav-sep"></div>
+      <ul>
+        <li><a href="#relate"><svg class="ci" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 5h9M7 10h9M7 15h9M4 5h.01M4 10h.01M4 15h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>延伸方向</a></li>
+        <li><a href="#overview"><svg class="ci" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 4h10v13l-5-3-5 3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>领域概览</a></li>
+      </ul>
+    </aside>
+
+    <!-- ============ 主内容区 ============ -->
+    <main class="main-col">
+
+      <!-- 1 领域概览 -->
+      <section class="panel block overview" id="overview" aria-labelledby="overview-t">
+        <div class="block-head">
+          <h2 id="overview-t">懂帝b 内容领域概览</h2>
+          <span class="sub">正片 · 回放 · 花絮 · 档案</span>
+        </div>
+        <p>
+          <strong>懂帝b</strong> 是一档以人物观察和现场对谈为核心的视频内容，目前由四条内容线并行：正片分集、直播回放、幕后花絮、角色与人物档案。正片按季更新，第二季共 24 集，单集 38—46 分钟，主线围绕沈砚、程野两位主持人展开；直播回放来自每周一次的深夜场，时长多在 90—130 分钟，以连线和观众提问为主，节奏比正片松散，但信息密度更高。
+        </p>
+        <p>
+          幕后花絮是容易被忽略的一条线，目前累计 31 条，单条 3—8 分钟，主要记录布景搭建、嘉宾到场前准备和临场改稿过程，对理解正片里某些突兀转折很有帮助。角色与人物档案则更像工具型内容，把出场人物、关系变化、关键道具按时间线整理，第二季新增 6 条，其中“沈砚线”与“暗线信物”两条被反复引用。
+        </p>
+        <p>
+          值得优先关注的是第二季第 6—8 集这一段，导演在访谈里提到这三集是整季结构的分水岭：前五集铺人物，第 6 集开始收线索，第 8 集《暗线》把两条时间线并到一起。如果只看一集判断是否值得追，多数观众会选第 3 集《回声》作为入口，因为它在叙事上最独立，不依赖前情。直播回放方面，11 月 27 日那场因为首次公开第二季结局的拍摄顺序，回看量在三天内翻了近四倍。
+        </p>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="panel block" id="picks" aria-labelledby="picks-t">
+        <div class="block-head">
+          <h2 id="picks-t">精选片单：12 个可直接开看的条目</h2>
+          <a class="more" href="#cats">按类型筛选 →</a>
+        </div>
+        <p class="block-desc">按“第一次接触 / 追更中 / 只想看回放”三种情形混排，卡片下方标注当前可看状态。</p>
+        <div class="card-grid" id="pickGrid">
+
+          <article class="pick-card" data-cat="正片" data-keywords="第二季 暗线 沈砚 程野">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-s2e08/400/300" width="400" height="300" alt="懂帝b第二季第八集暗线分集封面" loading="lazy">
+              <span class="badge">正片 · 第二季</span><span class="score">9.4</span>
+            </div>
+            <div class="pick-body">
+              <h3>第二季 第 8 集《暗线》</h3>
+              <div class="pick-tags"><span class="tag b">主线关键</span><span class="tag">双时间线</span><span class="tag">42 分钟</span></div>
+              <p>两条时间线在这一集正式合并，前五集埋下的信物线索全部回收。适合已经看到第 6 集的人，直接跳看会丢一半信息。</p>
+              <div class="pick-meta"><span class="hot">热度 98</span><span>·</span><span>今日上线</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card" data-cat="正片" data-keywords="回声 第三集 独立 入口">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-s2e03/400/300" width="400" height="300" alt="懂帝b第二季第三集回声分集封面" loading="lazy">
+              <span class="badge">正片 · 第二季</span><span class="score">9.2</span>
+            </div>
+            <div class="pick-body">
+              <h3>第二季 第 3 集《回声》</h3>
+              <div class="pick-tags"><span class="tag b">入门首选</span><span class="tag">单集独立</span><span class="tag">39 分钟</span></div>
+              <p>叙事最完整的一集，不依赖前情也能看懂，常被用来判断是否要继续追。对谈部分节奏偏慢，但结尾十分钟是全季口碑高点。</p>
+              <div class="pick-meta"><span class="hot">热度 91</span><span>·</span><span>已完结</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card" data-cat="回放" data-keywords="深夜直播 1127 结局 问答">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-live1127/400/300" width="400" height="300" alt="懂帝b十一月二十七日深夜直播回放封面" loading="lazy">
+              <span class="badge">直播回放</span><span class="score">9.0</span>
+            </div>
+            <div class="pick-body">
+              <h3>11/27 深夜直播回放</h3>
+              <div class="pick-tags"><span class="tag a">首次公开</span><span class="tag">127 分钟</span><span class="tag">观众问答</span></div>
+              <p>首次说明第二季结局的拍摄顺序，后半段回应了“第 8 集为什么倒着拍”的疑问。直播中提到的三个删减片段，目前只在花絮里出现过一个。</p>
+              <div class="pick-meta"><span class="hot">回看 4.1 万</span><span>·</span><span>11/27</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card" data-cat="档案" data-keywords="沈砚 角色档案 时间线">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-dangan/400/300" width="400" height="300" alt="懂帝b沈砚角色档案封面" loading="lazy">
+              <span class="badge">人物档案</span><span class="score">—</span>
+            </div>
+            <div class="pick-body">
+              <h3>沈砚线 · 角色档案整理</h3>
+              <div class="pick-tags"><span class="tag">时间线对照</span><span class="tag">6 条新增</span><span class="tag">工具向</span></div>
+              <p>把沈砚在两季里的出场节点按时间排成一条线，标注了哪几处台词在第二季被重新解释。看第 8 集之前过一遍，理解成本会低很多。</p>
+              <div class="pick-meta"><span>更新 6 条</span><span>·</span><span>11/29</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card" data-cat="花絮" data-keywords="布景 搭建 幕后 改稿">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-huaxu07/400/300" width="400" height="300" alt="懂帝b第二季布景搭建幕后花絮封面" loading="lazy">
+              <span class="badge">幕后花絮</span><span class="score">8.7</span>
+            </div>
+            <div class="pick-body">
+              <h3>花絮 07：主场景搭建全过程</h3>
+              <div class="pick-tags"><span class="tag">7 分钟</span><span class="tag">布景</span><span class="tag">临场改稿</span></div>
+              <p>记录了主场景从空棚到成型的六天，包含一次因为动线不合理而整体重排的过程。正片里第 8 集那场长镜头，就是这个改稿版本的直接结果。</p>
+              <div class="pick-meta"><span>播放 2.3 万</span><span>·</span><span>11/25</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card" data-cat="回放" data-keywords="第一季 收官 重聚 回放">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-s1final/400/300" width="400" height="300" alt="懂帝b第一季收官重聚回放封面" loading="lazy">
+              <span class="badge">直播回放</span><span class="score">8.9</span>
+            </div>
+            <div class="pick-body">
+              <h3>第一季收官重聚场</h3>
+              <div class="pick-tags"><span class="tag">108 分钟</span><span class="tag">全员到场</span><span class="tag">旧线索</span></div>
+              <p>第一季结束后的一次长时间对谈，把当时没讲清的三处伏笔逐一说明。第二季第 2 集重新提到的“旧号码”就出自这场直播。</p>
+              <div class="pick-meta"><span class="hot">回看 6.8 万</span><span>·</span><span>历史场</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card" data-cat="正片" data-keywords="第六集 分水岭 线索">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-s2e06/400/300" width="400" height="300" alt="懂帝b第二季第六集分水岭分集封面" loading="lazy">
+              <span class="badge">正片 · 第二季</span><span class="score">9.1</span>
+            </div>
+            <div class="pick-body">
+              <h3>第二季 第 6 集《收线》</h3>
+              <div class="pick-tags"><span class="tag b">结构分水岭</span><span class="tag">线索回收</span><span class="tag">44 分钟</span></div>
+              <p>整季从这里开始加速，前面五集散落的细节被逐条捡起。第 8 集那个反转所需的信息，在这一集已经全部给出，只是埋得比较浅。</p>
+              <div class="pick-meta"><span class="hot">热度 88</span><span>·</span><span>11/22</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card" data-cat="档案" data-keywords="道具 信物 清单 对照">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-daoxin/400/300" width="400" height="300" alt="懂帝b暗线信物道具档案封面" loading="lazy">
+              <span class="badge">道具档案</span><span class="score">—</span>
+            </div>
+            <div class="pick-body">
+              <h3>暗线信物 · 道具清单</h3>
+              <div class="pick-tags"><span class="tag">9 件道具</span><span class="tag">首次出现集数</span><span class="tag">工具向</span></div>
+              <p>列出九件关键道具的首次出现集数与持有人变化，附一张对照表。看第 8 集之前对一下这张表，能避免把两个相似物件认混。</p>
+              <div class="pick-meta"><span>更新 3 条</span><span>·</span><span>11/28</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card" data-cat="花絮" data-keywords="嘉宾 到场 准备 访谈">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-huaxu11/400/300" width="400" height="300" alt="懂帝b嘉宾到场前准备花絮封面" loading="lazy">
+              <span class="badge">幕后花絮</span><span class="score">8.5</span>
+            </div>
+            <div class="pick-body">
+              <h3>花絮 11：嘉宾到场前 40 分钟</h3>
+              <div class="pick-tags"><span class="tag">5 分钟</span><span class="tag">访谈准备</span><span class="tag">临场</span></div>
+              <p>拍下了对谈前最忙的一段：改提纲、换机位、临时加一个提问。这一场最终删掉了两个问题，其中一个在花絮结尾被补问。</p>
+              <div class="pick-meta"><span>播放 1.7 万</span><span>·</span><span>11/24</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card" data-cat="正片" data-keywords="第一季 第一集 起点 补课">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-s1e01/400/300" width="400" height="300" alt="懂帝b第一季第一集起点分集封面" loading="lazy">
+              <span class="badge">正片 · 第一季</span><span class="score">8.6</span>
+            </div>
+            <div class="pick-body">
+              <h3>第一季 第 1 集《起点》</h3>
+              <div class="pick-tags"><span class="tag">补课起点</span><span class="tag">36 分钟</span><span class="tag">慢热</span></div>
+              <p>第一季的开篇，节奏比第二季慢不少，但人物关系和基本设定都在这里立住。想从头补课的人基本都从这一集开始。</p>
+              <div class="pick-meta"><span>热度 74</span><span>·</span><span>已完结</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card" data-cat="回放" data-keywords="连线 观众 提问 场次">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-live1113/400/300" width="400" height="300" alt="懂帝b十一月十三日连线直播回放封面" loading="lazy">
+              <span class="badge">直播回放</span><span class="score">8.4</span>
+            </div>
+            <div class="pick-body">
+              <h3>11/13 连线专场回放</h3>
+              <div class="pick-tags"><span class="tag">96 分钟</span><span class="tag">观众连线</span><span class="tag">争论</span></div>
+              <p>以观众连线为主的一场，中途有一段关于“第 6 集是否算剧透”的争论，是这一季讨论度最高的直播片段之一。</p>
+              <div class="pick-meta"><span>回看 2.9 万</span><span>·</span><span>11/13</span></div>
+            </div>
+          </article>
+
+          <article class="pick-card" data-cat="档案" data-keywords="程野 人物 关系 变化">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dongdi-chengye/400/300" width="400" height="300" alt="懂帝b程野人物关系档案封面" loading="lazy">
+              <span class="badge">人物档案</span><span class="score">—</span>
+            </div>
+            <div class="pick-body">
+              <h3>程野 · 人物关系变化图</h3>
+              <div class="pick-tags"><span class="tag">关系图</span><span class="tag">两季对照</span><span class="tag">工具向</span></div>
+              <p>把程野与其余六位主要人物的关系按集数画成变化图，标出态度转折点。第二季第 4 集那次态度转变，在第 8 集有了另一层解释。</p>
+              <div class="pick-meta"><span>更新 2 条</span><span>·</span><span>11/26</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="filter-empty" id="pickEmpty">没有匹配的条目。可以换个关键词，或点上方“按类型筛选”清除条件。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="panel block" id="updates" aria-labelledby="updates-t">
+        <div class="block-head">
+          <h2 id="updates-t">最新更新与上线动态</h2>
+          <span class="sub">截至 11 月 29 日</span>
+        </div>
+        <div class="update-list">
+          <div class="update-item"><span class="time">11/29</span><div><div class="ut">第二季 第 8 集《暗线》上线</div><div class="ud">42 分钟正片，双时间线合并，附一条 6 分钟拍摄说明。</div></div></div>
+          <div class="update-item"><span class="time">11/29</span><div><div class="ut">暗线信物道具清单更新</div><div class="ud">新增 3 件道具，补入首次出现集数与持有人变化。</div></div></div>
+          <div class="update-item"><span class="time">11/28</span><div><div class="ut">沈砚线角色档案补录 6 条</div><div class="ud">含两处被第二季重新解释的台词，附时间线对照。</div></div></div>
+          <div class="update-item"><span class="time">11/27</span><div><div class="ut">深夜直播回放上线</div><div class="ud">127 分钟，首次公开第二季结局拍摄顺序。</div></div></div>
+          <div class="update-item"><span class="time">11/26</span><div><div class="ut">程野人物关系图更新</div><div class="ud">补入第 4 集态度转折点的第二种解释。</div></div></div>
+          <div class="update-item"><span class="time">11/25</span><div><div class="ut">花絮 07：主场景搭建全过程</div><div class="ud">7 分钟，包含一次整体重排与改稿过程。</div></div></div>
+          <div class="update-item"><span class="time">11/24</span><div><div class="ut">花絮 11：嘉宾到场前 40 分钟</div><div class="ud">5 分钟，记录提纲临时调整与删掉的两个问题。</div></div></div>
+          <div class="update-item"><span class="time">11/22</span><div><div class="ut">第二季 第 6 集《收线》上线</div><div class="ud">44 分钟，整季结构分水岭，线索开始集中回收。</div></div></div>
+          <div class="update-item"><span class="time">11/20</span><div><div class="ut">第二季第 9—10 集定档</div><div class="ud">分别定于 12 月 3 日、12 月 6 日 20:00 上线。</div></div></div>
+          <div class="update-item"><span class="time">11/13</span><div><div class="ut">连线专场回放上线</div><div class="ud">96 分钟，含关于第 6 集是否算剧透的争论片段。</div></div></div>
+        </div>
+      </section>
+
+      <!-- 4 分类入口（筛选） -->
+      <section class="panel block" id="cats" aria-labelledby="cats-t">
+        <div class="block-head">
+          <h2 id="cats-t">按类型筛选片单</h2>
+          <span class="sub">选中后仅显示对应条目</span>
+        </div>
+        <p class="block-desc">八个类别对应实际内容线，点一下即可过滤上方片单；再点一次取消。</p>
+        <div class="cat-grid" id="catGrid" role="group" aria-label="内容类型筛选">
+          <button class="cat-btn" type="button" data-cat="正片" aria-pressed="false"><b>正片分集</b><span>两季共 128 集</span></button>
+          <button class="cat-btn" type="button" data-cat="回放" aria-pressed="false"><b>直播回放</b><span>46 场完整录像</span></button>
+          <button class="cat-btn" type="button" data-cat="花絮" aria-pressed="false"><b>幕后花絮</b><span>31 条短片</span></button>
+          <button class="cat-btn" type="button" data-cat="档案" aria-pressed="false"><b>角色档案</b><span>人物与关系线</span></button>
+          <button class="cat-btn" type="button" data-cat="档案" aria-pressed="false"><b>道具线索</b><span>信物与道具表</span></button>
+          <button class="cat-btn" type="button" data-cat="正片" aria-pressed="false"><b>主线必看</b><span>结构关键集</span></button>
+          <button class="cat-btn" type="button" data-cat="回放" aria-pressed="false"><b>观众问答</b><span>连线与提问场</span></button>
+          <button class="cat-btn" type="button" data-cat="花絮" aria-pressed="false"><b>拍摄现场</b><span>布景与改稿记录</span></button>
+        </div>
+        <div class="filter-status">
+          <span id="filterText">当前显示全部 12 个条目</span>
+          <button class="clear" type="button" id="clearFilter">清除筛选</button>
+        </div>
+        <div class="filter-empty" id="catEmpty">该类型下暂时没有卡片，试试“正片分集”或“直播回放”。</div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="panel block deep" id="deep" aria-labelledby="deep-t">
+        <div class="block-head">
+          <h2 id="deep-t">深度解析：正片与直播回放该怎么区分</h2>
+        </div>
+        <p class="lead">很多人把 <strong>懂帝b</strong> 当成单一节目，实际上正片和直播回放是两套完全不同的叙事逻辑。分不清这两者，容易在第 8 集这种关键集上判断失误，也容易在回放里找错信息。</p>
+
+        <h3>正片：剪辑后的封闭叙事</h3>
+        <p>正片是剪过的，每一集有明确的开头和结尾，信息经过取舍。第二季把主线拆成明暗两条：明线是每集的对谈主题，暗线是信物的流转。第 6 集之前，暗线只以背景出现；从第 6 集开始，暗线被提到前台，观众才意识到前五集里那些看似随意的镜头都有用途。</p>
+        <ul>
+          <li><b>节奏单元是“集”</b>：单集 38—46 分钟，一集一个完整话题，适合一次看完。</li>
+          <li><b>信息经过筛选</b>：删掉的片段不会出现在正片，但可能出现在花絮里。</li>
+          <li><b>判断入口看第 3 集</b>：它是全季最独立的一集，能代表整体调性。</li>
+        </ul>
+
+        <h3>直播回放：未剪辑的过程记录</h3>
+        <p>直播回放保留了大量试错过程，包括说错、改口、临时加问。它的价值不在于信息准确，而在于能看到判断是怎么形成的。11 月 27 日那场之所以回看量暴涨，就是因为主创在直播里第一次完整讲了结局的拍摄顺序，而这个顺序在正片里是看不出来的。</p>
+        <ul>
+          <li><b>节奏单元是“场”</b>：单场 90—130 分钟，中途可能跑题，但跑题处常有真话。</li>
+          <li><b>信息密度高但重复多</b>：适合开倍速，或直接看时间轴标记的问答段。</li>
+          <li><b>优先看收官场与连线场</b>：这两类场次通常会正面回应争议。</li>
+        </ul>
+
+        <h3>两种内容线的实际对照</h3>
+        <div class="compare">
+          <div class="compare-col c1">
+            <div class="ch">正片分集</div>
+            <ul>
+              <li>有明确起止，单集独立成立</li>
+              <li>线索埋得浅，回看才发现</li>
+              <li>评价看完成度与结构</li>
+              <li>补课按集数顺序最稳</li>
+            </ul>
+          </div>
+          <div class="compare-col c2">
+            <div class="ch">直播回放</div>
+            <ul>
+              <li>过程完整，含试错与改口</li>
+              <li>常直接说明创作意图</li>
+              <li>评价看信息增量与真实度</li>
+              <li>补课按场次主题挑最省时</li>
+            </ul>
+          </div>
+        </div>
+        <p style="margin-top:12px">判断一段内容值不值得投入时间，可以先问两个问题：这段内容是否提供了正片里看不到的信息？这个信息是否影响对主线人物的理解？两个都是“是”，优先级最高；只有一个“是”，可以当作补充；两个都“否”，基本属于重复消费。</p>
+      </section>
+
+      <!-- 6 观看路径 -->
+      <section class="panel block" id="guide" aria-labelledby="guide-t">
+        <div class="block-head">
+          <h2 id="guide-t">观看路径：从哪一集开始，怎么排顺序</h2>
+          <span class="sub">按投入时间分三档</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="num" aria-hidden="true"></span>
+            <div class="sc">
+              <h4>先看第 3 集《回声》，用 39 分钟判断调性</h4>
+              <p>这一集不依赖前情，结尾十分钟是全季口碑高点。看完如果对人物关系有兴趣，再决定是否补前两集。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="num" aria-hidden="true"></span>
+            <div class="sc">
+              <h4>补第 6 集《收线》，理解结构转折</h4>
+              <p>第 6 集是整季的分水岭，线索从这里开始集中回收。跳过前五集直接看第 6 集会有少量信息缺口，但不会影响主线判断。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="num" aria-hidden="true"></span>
+            <div class="sc">
+              <h4>看第 8 集前，先过一遍道具清单与沈砚线档案</h4>
+              <p>这两份档案合计阅读时间约 12 分钟，能把九件道具和人物节点对上。第 8 集的信息密度最高，提前对表可以少退回去看。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="num" aria-hidden="true"></span>
+            <div class="sc">
+              <h4>用 11/27 直播回放补创作意图</h4>
+              <p>只想了解结局为什么这样拍，可以直接跳问答段；想完整听创作过程，建议整场看，前 40 分钟的铺垫对理解后半段有用。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="num" aria-hidden="true"></span>
+            <div class="sc">
+              <h4>最后按兴趣挑花絮</h4>
+              <p>花絮 07 讲布景，花絮 11 讲访谈准备，两条方向不同。如果对某一场正片里的长镜头好奇，先看 07。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="panel block faq" id="faq" aria-labelledby="faq-t">
+        <div class="block-head">
+          <h2 id="faq-t">常见问题</h2>
+        </div>
+        <details>
+          <summary>懂帝b 第二季一般多久更新一集？</summary>
+          <div class="fa-a">固定为每周三、周六 20:00 各更新一集，遇到直播场次顺延一天。第 9 集定于 12 月 3 日，第 10 集定于 12 月 6 日，后续档期按同一节奏推进。</div>
+        </details>
+        <details>
+          <summary>第一次接触，从哪一集开始看比较好？</summary>
+          <div class="fa-a">多数人从第二季第 3 集《回声》开始，因为它在叙事上最独立，不依赖前情。如果更在意主线结构，也可以从第 6 集《收线》进入，再回头补前五集。</div>
+        </details>
+        <details>
+          <summary>正片和直播回放有什么区别，需要都看吗？</summary>
+          <div class="fa-a">正片是剪辑后的封闭叙事，一集一个完整话题；直播回放保留试错过程，常直接说明创作意图。不必都看：只看正片能理解剧情，但想知道结局为什么那样拍，需要补 11/27 那场回放。</div>
+        </details>
+        <details>
+          <summary>第 8 集《暗线》不看前面几集会看不懂吗？</summary>
+          <div class="fa-a">会丢掉一部分信息。第 8 集把两条时间线合并，前五集埋下的信物线索在这里回收。建议至少先看第 6 集，并过一遍暗线信物道具清单，理解成本会明显降低。</div>
+        </details>
+        <details>
+          <summary>沈砚线和程野线有什么不同？</summary>
+          <div class="fa-a">沈砚线偏暗线，主要靠道具和台词细节推进，变化是渐进的；程野线偏明线，态度转折集中且外显，第二季第 4 集那次转变最明显。两条线在第 8 集交汇。</div>
+        </details>
+        <details>
+          <summary>直播回放的场次该怎么挑，全部看完太费时间。</summary>
+          <div class="fa-a">优先看两类：收官重聚场和观众连线场。前者通常正面回应争议，后者常有关于剧情的争论片段。其余场次可以只看时间轴标记的问答段，信息增量集中在后半段。</div>
+        </details>
+      </section>
+
+      <!-- 8 观众评论 -->
+      <section class="panel block" id="comments" aria-labelledby="comments-t">
+        <div class="block-head">
+          <h2 id="comments-t">观众评论</h2>
+          <span class="sub">14 条 · 围绕具体条目</span>
+        </div>
+        <div class="comment-grid">
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#1f3ae0">林</span><span class="cm-name">林间有雾</span><span class="cm-about">第 8 集</span></div><p>第 8 集倒着拍那段确实有点冒险，前半段我一度以为播错顺序了，看到第 30 分钟才反应过来。</p><div class="cm-foot"><span>有用 128</span><span>11/29</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#e8462b">陈</span><span class="cm-name">陈小满</span><span class="cm-about">第 3 集</span></div><p>从第 3 集入的坑，看完直接回头补了前两集。结尾十分钟是真的稳，节奏一点没拖。</p><div class="cm-foot"><span>有用 96</span><span>11/28</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#0f7a52">周</span><span class="cm-name">周末不加班</span><span class="cm-about">11/27 回放</span></div><p>11/27 那场直播值回时间，主创把拍摄顺序讲清楚之后，第 8 集很多地方就说得通了。</p><div class="cm-foot"><span>有用 211</span><span>11/28</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#b8860b">苏</span><span class="cm-name">苏打水没气</span><span class="cm-about">道具清单</span></div><p>道具清单这个整理挺实用，我就是靠它才分清那两个长得差不多的信物，之前一直认混。</p><div class="cm-foot"><span>有用 74</span><span>11/28</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#6b3fa0">何</span><span class="cm-name">何处惹尘埃</span><span class="cm-about">花絮 07</span></div><p>花絮 07 比正片有意思，看到布景整体重排那段，才知道第 8 集那个长镜头是改出来的。</p><div class="cm-foot"><span>有用 63</span><span>11/26</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#1f3ae0">沈</span><span class="cm-name">沈家二公子</span><span class="cm-about">沈砚线</span></div><p>沈砚线档案里标的那两处台词，我回看第一季才发现确实前后呼应，之前完全没注意。</p><div class="cm-foot"><span>有用 89</span><span>11/28</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#e8462b">李</span><span class="cm-name">李不白</span><span class="cm-about">第 6 集</span></div><p>第 6 集说是分水岭，但我第一次看没觉得，二刷才看出线索从这集开始收。可能是我看得太急。</p><div class="cm-foot"><span>有用 41</span><span>11/25</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#0f7a52">吴</span><span class="cm-name">吴桐不落叶</span><span class="cm-about">第一季</span></div><p>第一季节奏确实慢，第 1 集我看了两次才看完。但补完之后再看第二季，信息量差别很明显。</p><div class="cm-foot"><span>有用 37</span><span>11/24</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#b8860b">郑</span><span class="cm-name">郑在下雨</span><span class="cm-about">11/13 回放</span></div><p>11/13 那场关于“第 6 集算不算剧透”的争论有点意思，两边说的其实都有道理。</p><div class="cm-foot"><span>有用 52</span><span>11/22</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#6b3fa0">许</span><span class="cm-name">许一诺</span><span class="cm-about">第 8 集</span></div><p>第 8 集信息密度太高，我暂停了三次才理清两条时间线。建议先看道具清单再进。</p><div class="cm-foot"><span>有用 118</span><span>11/29</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#1f3ae0">高</span><span class="cm-name">高架桥下</span><span class="cm-about">程野线</span></div><p>程野关系图那张看不太懂，转折点标得有点密。不过第 4 集那次态度转变，第 8 集确实有另一种解释。</p><div class="cm-foot"><span>有用 29</span><span>11/27</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#e8462b">冯</span><span class="cm-name">冯唐易老</span><span class="cm-about">花絮 11</span></div><p>花絮 11 里删掉的那两个问题，比留下来的有意思。结尾补问的那个才是关键。</p><div class="cm-foot"><span>有用 48</span><span>11/25</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#0f7a52">邓</span><span class="cm-name">邓等等</span><span class="cm-about">回放场次</span></div><p>回放全看太费时间，我一般只看问答段。但收官重聚那场建议整场看，前四十分钟铺垫有用。</p><div class="cm-foot"><span>有用 66</span><span>11/23</span></div></div>
+          <div class="comment"><div class="cm-head"><span class="avatar" style="background:#b8860b">曹</span><span class="cm-name">曹小北</span><span class="cm-about">整体</span></div><p>整体不错，就是第二季前五集有点闷，撑到第 6 集才起来。如果朋友问，我会让他直接看第 3 集。</p><div class="cm-foot"><span>有用 33</span><span>11/21</span></div></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="panel block" id="news" aria-labelledby="news-t">
+        <div class="block-head">
+          <h2 id="news-t">相关资讯</h2>
+          <span class="sub">动态与档期</span>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dongdi-news01/600/400" width="600" height="400" alt="懂帝b第二季第九集定档资讯配图" loading="lazy">
+            <div class="news-body">
+              <h3>第二季第 9、10 集定档 12 月 3 日与 12 月 6 日</h3>
+              <p class="nd">两集分别接续第 8 集的双时间线，官方说明第 9 集会回到第一季的某个场景补拍。</p>
+              <div class="news-meta"><span class="cat">档期</span><span>2026-11-20</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dongdi-news02/600/400" width="600" height="400" alt="懂帝b深夜直播回看量增长资讯配图" loading="lazy">
+            <div class="news-body">
+              <h3>11/27 深夜直播回看量三天增长近四倍</h3>
+              <p class="nd">主要来自结局拍摄顺序公开后的二次传播，观众集中在问答段反复回看。</p>
+              <div class="news-meta"><span class="cat">数据</span><span>2026-11-29</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dongdi-news03/600/400" width="600" height="400" alt="懂帝b道具档案更新资讯配图" loading="lazy">
+            <div class="news-body">
+              <h3>暗线信物道具清单新增三件道具</h3>
+              <p class="nd">新增道具均在第 8 集出现，其中一件与第一季第 5 集的背景道具为同一物件。</p>
+              <div class="news-meta"><span class="cat">档案</span><span>2026-11-29</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dongdi-news04/600/400" width="600" height="400" alt="懂帝b花絮更新资讯配图" loading="lazy">
+            <div class="news-body">
+              <h3>花絮 07 上线：主场景搭建与一次整体重排</h3>
+              <p class="nd">七分钟短片记录了布景从空棚到成型的六天，包含因动线不合理而重排的过程。</p>
+              <div class="news-meta"><span class="cat">幕后</span><span>2026-11-25</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dongdi-news05/600/400" width="600" height="400" alt="懂帝b观众讨论焦点资讯配图" loading="lazy">
+            <div class="news-body">
+              <h3>社区讨论焦点：第 6 集是否构成剧透</h3>
+              <p class="nd">讨论集中在第 6 集提前给出第 8 集反转所需信息，是否影响首次观看体验。</p>
+              <div class="news-meta"><span class="cat">讨论</span><span>2026-11-22</span></div>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/dongdi-news06/600/400" width="600" height="400" alt="懂帝b第一季重聚场回放资讯配图" loading="lazy">
+            <div class="news-body">
+              <h3>第一季收官重聚场回放重新进入热看榜</h3>
+              <p class="nd">因第二季第 2 集重新提到“旧号码”线索，这场旧回放的观看量本周回升明显。</p>
+              <div class="news-meta"><span class="cat">回放</span><span>2026-11-21</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="panel block" id="relate" aria-labelledby="relate-t">
+        <div class="block-head">
+          <h2 id="relate-t">相关推荐：延伸方向</h2>
+        </div>
+        <p class="block-desc">与精选片单角度不同，这里列的是看完之后的延伸方向与具体线索词。</p>
+        <div class="rel-tags">
+          <a class="rel-tag" href="#deep">双时间线叙事 <span class="rc">解析</span></a>
+          <a class="rel-tag" href="#picks">暗线信物考据 <span class="rc">档案</span></a>
+          <a class="rel-tag" href="#faq">第 8 集拍摄顺序 <span class="rc">问答</span></a>
+          <a class="rel-tag" href="#guide">补课顺序建议 <span class="rc">路径</span></a>
+          <a class="rel-tag" href="#picks">花絮与删减片段 <span class="rc">幕后</span></a>
+          <a class="rel-tag" href="#news">第二季档期变化 <span class="rc">资讯</span></a>
+          <a class="rel-tag" href="#comments">观众争论焦点 <span class="rc">讨论</span></a>
+          <a class="rel-tag" href="#rank">本周热度条目 <span class="rc">榜单</span></a>
+        </div>
+      </section>
+
+      <!-- 11 热度榜 -->
+      <section class="panel block" id="rank" aria-labelledby="rank-t">
+        <div class="block-head">
+          <h2 id="rank-t">本周热度榜</h2>
+          <span class="sub">按一周内播放与回看综合排序</span>
+        </div>
+        <ol class="rank-list">
+          <li class="rank-item"><span class="rank-no">1</span><div><div class="rt">第二季 第 8 集《暗线》</div><div class="rs">正片 · 今日上线</div></div><span class="rv">98</span></li>
+          <li class="rank-item"><span class="rank-no">2</span><div><div class="rt">11/27 深夜直播回放</div><div class="rs">回放 · 首次公开结局拍摄顺序</div></div><span class="rv">94</span></li>
+          <li class="rank-item"><span class="rank-no">3</span><div><div class="rt">第二季 第 3 集《回声》</div><div class="rs">正片 · 入门首选</div></div><span class="rv">91</span></li>
+          <li class="rank-item"><span class="rank-no">4</span><div><div class="rt">第二季 第 6 集《收线》</div><div class="rs">正片 · 结构分水岭</div></div><span class="rv">88</span></li>
+          <li class="rank-item"><span class="rank-no">5</span><div><div class="rt">沈砚线 · 角色档案整理</div><div class="rs">档案 · 本周更新 6 条</div></div><span class="rv">85</span></li>
+          <li class="rank-item"><span class="rank-no">6</span><div><div class="rt">暗线信物 · 道具清单</div><div class="rs">档案 · 新增 3 件道具</div></div><span class="rv">82</span></li>
+          <li class="rank-item"><span class="rank-no">7</span><div><div class="rt">花絮 07：主场景搭建全过程</div><div class="rs">花絮 · 7 分钟</div></div><span class="rv">79</span></li>
+          <li class="rank-item"><span class="rank-no">8</span><div><div class="rt">第一季收官重聚场</div><div class="rs">回放 · 旧线索说明</div></div><span class="rv">77</span></li>
+        </ol>
+      </section>
+
+    </main>
+
+    <!-- ============ 右侧辅助栏 ============ -->
+    <aside class="side-col" aria-label="辅助信息">
+      <section class="panel side-card" aria-labelledby="side-hot">
+        <h2 id="side-hot"><span class="bar" aria-hidden="true"></span>正在热看</h2>
+        <ol class="hot-list">
+          <li><a href="#picks"><span class="hn">1</span><span>第二季 第 8 集《暗线》</span><span class="ht">正片</span></a></li>
+          <li><a href="#picks"><span class="hn">2</span><span>11/27 深夜直播回放</span><span class="ht">回放</span></a></li>
+          <li><a href="#picks"><span class="hn">3</span><span>第 3 集《回声》</span><span class="ht">正片</span></a></li>
+          <li><a href="#picks"><span class="hn">4</span><span>第 6 集《收线》</span><span class="ht">正片</span></a></li>
+          <li><a href="#picks"><span class="hn">5</span><span>暗线信物道具清单</span><span class="ht">档案</span></a></li>
+          <li><a href="#picks"><span class="hn">6</span><span>花絮 07：主场景搭建</span><span class="ht">花絮</span></a></li>
+          <li><a href="#picks"><span class="hn">7</span><span>程野人物关系变化图</span><span class="ht">档案</span></a></li>
+        </ol>
+      </section>
+
+      <section class="panel side-card" aria-labelledby="side-sched">
+        <h2 id="side-sched"><span class="bar" aria-hidden="true"></span>追更日历</h2>
+        <div class="sched">
+          <div class="sched-item"><span class="sd">12/03</span><div><div class="sc-t">第二季 第 9 集</div><div class="sc-s">20:00 上线 · 回到第一季场景补拍</div></div></div>
+          <div class="sched-item"><span class="sd">12/06</span><div><div class="sc-t">第二季 第 10 集</div><div class="sc-s">20:00 上线 · 双线正式收束</div></div></div>
+          <div class="sched-item"><span class="sd">12/04</span><div><div class="sc-t">深夜直播场</div><div class="sc-s">22:30 开播 · 主题为道具与场景</div></div></div>
+          <div class="sched-item"><span class="sd">每周三/六</span><div><div class="sc-t">正片固定更新</div><div class="sc-s">20:00 · 遇直播场顺延一天</div></div></div>
+        </div>
+      </section>
+
+      <section class="quote-card" aria-label="主创创作说明摘录">
+        <div class="qmark" aria-hidden="true">“</div>
+        <p>第 8 集是先拍结尾再拍开头的。我们想让演员在知道结局的状态下演前面的部分，那些眼神里的犹豫才是真的。</p>
+        <div class="qa"><b>主创创作说明</b><span>· 摘录自 11/27 直播回放</span></div>
+      </section>
+
+      <p class="side-note">片单状态、更新日期与热度数值为索引整理示例，实际以正片上线情况为准。条目名称与集数按第二季当前进度标注。</p>
+    </aside>
+
+  </div>
+</div>
+
+<!-- ============ 页尾 ============ -->
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="brand-name">懂帝b在线观看</span>
+        <p>围绕懂帝b系列的正片分集、直播回放、幕后花絮与角色档案的内容索引，按更新进度与类型标签整理，方便追更观众与查找回放的人快速定位。</p>
+      </div>
+      <div class="foot-col">
+        <h3>内容线</h3>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#updates">更新动态</a></li>
+          <li><a href="#cats">分类筛选</a></li>
+          <li><a href="#rank">本周热度榜</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>阅读与判断</h3>
+        <ul>
+          <li><a href="#deep">正片与回放对比</a></li>
+          <li><a href="#guide">观看路径建议</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#relate">延伸方向</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>社区与动态</h3>
+        <ul>
+          <li><a href="#comments">观众评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+          <li><a href="#overview">领域概览</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>内容索引整理 · 非官方站点 · 条目信息以正片上线情况为准</span>
+      <div class="legal">
+        <span>片单状态、热度与评分均为示例数据</span>
+        <span>© 2026 懂帝b在线观看 内容索引</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .pick-card'));
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('#catGrid .cat-btn'));
+  var filterText = document.getElementById('filterText');
+  var catEmpty = document.getElementById('catEmpty');
+  var pickEmpty = document.getElementById('pickEmpty');
+  var clearBtn = document.getElementById('clearFilter');
+  var input = document.getElementById('q');
+  var activeCat = null;
+  var query = '';
+
+  function apply(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = !activeCat || card.getAttribute('data-cat') === activeCat;
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var qOk = !query || kw.toLowerCase().indexOf(query) !== -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(activeCat){
+      filterText.textContent = '当前筛选：' + activeCat + ' · 共 ' + shown + ' 个条目';
+    } else if(query){
+      filterText.textContent = '搜索“' + query + '” · 共 ' + shown + ' 个条目';
+    } else {
+      filterText.textContent = '当前显示全部 ' + cards.length + ' 个条目';
+    }
+    var empty = shown === 0;
+    catEmpty.classList.toggle('show', empty && !!activeCat);
+    pickEmpty.classList.toggle('show', empty && !activeCat);
+    if(empty && activeCat){
+      pickEmpty.classList.add('show');
+    } else if(!empty){
+      pickEmpty.classList.remove('show');
+    }
+  }
+
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cat = btn.getAttribute('data-cat');
+      if(activeCat === cat){
+        activeCat = null;
+        btn.setAttribute('aria-pressed','false');
+      } else {
+        activeCat = cat;
+        buttons.forEach(function(b){
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+      }
+      if(activeCat === null){
+        buttons.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      }
+      apply();
+    });
+  });
+
+  clearBtn.addEventListener('click', function(){
+    activeCat = null;
+    query = '';
+    if(input) input.value = '';
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+    apply();
+  });
+
+  if(input){
+    input.addEventListener('input', function(){
+      query = input.value.trim().toLowerCase();
+      apply();
+    });
+  }
+
+  apply();
+})();
+</script>
+</body>
+                                                                                                   </html>
